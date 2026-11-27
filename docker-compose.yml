@@ -1,0 +1,23 @@
+name: estudiante08
+
+services:
+  db:
+    container_name: est08_db
+    image: postgres:18
+    env_file: .env
+    volumes:
+      - pgdata:/var/lib/postgresql
+    restart: unless-stopped
+
+  api:
+    container_name: est08_api
+    build: .
+    ports:
+      - "8008:5000"
+    env_file: .env
+    depends_on:
+      - db
+    restart: unless-stopped
+
+volumes:
+  pgdata:
