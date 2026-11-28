@@ -1,0 +1,13 @@
+===== Monitoreo 2026-11-27 11:21:05 =====
+API: responde (OK)
+--- Estado de los contenedores ---
+NAME        IMAGE              COMMAND                  SERVICE   CREATED         STATUS                 PORTS
+est08_api   estudiante08-api   "gunicorn --bind 0.0…"   api       26 hours ago    Up 8 hours (healthy)   0.0.0.0:8008->5000/tcp, [::]:8008->5000/tcp
+est08_db    postgres:18        "docker-entrypoint.s…"   db        3 minutes ago   Up 3 minutes           5432/tcp
+--- Últimos registros de la API ---
+{"fecha": "2026-11-27T11:19:17+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/tareas", "estado": 200, "duracion_ms": 12.4, "ip": "192.168.128.1"}
+{"fecha": "2026-11-27T11:19:42+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 18.62, "ip": "127.0.0.1"}
+{"fecha": "2026-11-27T11:20:13+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 33.18, "ip": "127.0.0.1"}
+{"fecha": "2026-11-27T11:20:44+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 15.48, "ip": "127.0.0.1"}
+{"fecha": "2026-11-27T11:21:05+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 35.25, "ip": "192.168.128.1"}
+
